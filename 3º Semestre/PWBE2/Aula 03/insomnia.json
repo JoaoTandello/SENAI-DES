@@ -1,0 +1,103 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-02-27T10:54:40.243Z",
+  "__export_source": "backend-aula",
+  "resources": [
+    {
+      "_id": "wrk_backend",
+      "_type": "workspace",
+      "name": "Backend Aula"
+    },
+    {
+      "_id": "fld_Aula 03",
+      "_type": "request_group",
+      "parentId": "wrk_backend",
+      "name": "Aula 03"
+    },
+    {
+      "_id": "fld_carro",
+      "_type": "request_group",
+      "parentId": "fld_Aula 03",
+      "name": "carro"
+    },
+    {
+      "_id": "req_carro_GET_ALL",
+      "_type": "request",
+      "parentId": "fld_carro",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Listar",
+      "method": "GET",
+      "url": "http://localhost:3000/carro/listar"
+    },
+    {
+      "_id": "req_carro_GET_ID",
+      "_type": "request",
+      "parentId": "fld_carro",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Buscar",
+      "method": "GET",
+      "url": "http://localhost:3000/carro/buscar/:id"
+    },
+    {
+      "_id": "req_carro_POST",
+      "_type": "request",
+      "parentId": "fld_carro",
+      "name": "Cadastrar",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "method": "POST",
+      "url": "http://localhost:3000/carro/cadastrar",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"placa\": \"string\",\n  \"marca\": \"string\",\n  \"modelo\": \"string\",\n  \"ano\": 0\n}"
+      }
+    },
+    {
+      "_id": "req_carro_PUT",
+      "_type": "request",
+      "parentId": "fld_carro",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Atualizar",
+      "method": "PUT",
+      "url": "http://localhost:3000/carro/atualizar/:id",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"placa\": \"string\",\n  \"marca\": \"string\",\n  \"modelo\": \"string\",\n  \"ano\": 0\n}"
+      }
+    },
+    {
+      "_id": "req_carro_DELETE",
+      "_type": "request",
+      "parentId": "fld_carro",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "name": "Excluir",
+      "method": "DELETE",
+      "url": "http://localhost:3000/carro/excluir/:id"
+    }
+  ]
+}

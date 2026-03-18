@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Locadora - Cadastro de Filme</h1>
+        <button onclick="abrirModal()"> Novo Filme</button>
+    </header>
+
+    <main>
+        <table>
+            <thead>
+                <tr>
+                    <th>Titulo</th>
+                    <th>Lançamento</th>
+                    <th>Produtora</th>
+                    <th>Gênero</th>
+                    <th>Foto</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="dados"></tbody>
+        </table>
+    </main>
+
+    <div id="modalCli" class="modal">
+        <form id="formCli" class="modal-content">
+            <h2>Novo Filme</h2>
+
+            <input type="text" name="titulo" placeholder="Titulo" required>
+            <input type="text" name="lancamento" placeholder="Lançamento" required>
+            <input type="text" name="produtora" placeholder="Produtora" required>
+            <input type="text" name="genero" placeholder="Genero" required>
+            <input type="text" name="foto" placeholder="URL da foto do filme" required>
+
+            <div class="modal-buttons">
+                <button type="submit">Salvar</button>
+                <button type="reset" onclick="fecharModal()">Cancelar</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
