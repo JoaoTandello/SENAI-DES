@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locadora</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <header class="bg-dark text-white p-3 d-flex justify-content-between align-items-center">
+        <h1 class="h3">Locadora - Cadastro de Filme</h1>
+        <button class="btn btn-light" onclick="abrirModal()">Novo Filme</button>
+    </header>
+
+    <main class="container mt-3">
+        <table class="table table-bordered text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Titulo</th>
+                    <th>Lançamento</th>
+                    <th>Produtora</th>
+                    <th>Gênero</th>
+                    <th>Foto</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="dados"></tbody>
+        </table>
+    </main>
+
+    <!-- Modal -->
+    <div id="modalCli" class="modal" tabindex="-1">
+        <div class="modal-dialog">
+            <form id="formCli" class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Novo Filme</h5>
+                    <button type="button" class="btn-close" onclick="fecharModal()"></button>
+                </div>
+
+                <div class="modal-body d-flex flex-column gap-2">
+                    <input type="text" class="form-control" name="titulo" placeholder="Titulo" required>
+                    <input type="text" class="form-control" name="lancamento" placeholder="Lançamento" required>
+                    <input type="text" class="form-control" name="produtora" placeholder="Produtora" required>
+                    <input type="text" class="form-control" name="genero" placeholder="Genero" required>
+                    <input type="text" class="form-control" name="foto" placeholder="URL da foto do filme" required>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-success">Salvar</button>
+                    <button type="reset" class="btn btn-secondary" onclick="fecharModal()">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
